@@ -1,0 +1,118 @@
+/* ============================================================
+   kontakt.css  –  Kontaktsida
+   Importeras efter style.css. Delar navbar/footer med startsidan.
+   ============================================================ */
+
+/* ── Page hero (header banner) ────────────────────────────── */
+.page-hero {
+  background: linear-gradient(135deg, var(--clr-nav-bg) 0%, #2563c7 100%);
+  color: #fff;
+  padding: var(--space-2xl) 0;
+  border-bottom: 3px solid var(--clr-cta-bg);
+}
+
+.page-hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  margin-bottom: var(--space-sm);
+}
+
+.page-hero__sub {
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  opacity: .88;
+  max-width: 55ch;
+}
+
+/* ── Contact section wrapper ──────────────────────────────── */
+.contact-section {
+  padding: var(--space-2xl) 0;
+}
+
+.contact-section__inner {
+  display: flex;
+  justify-content: center;
+}
+
+/* ── Contact info block ───────────────────────────────────── */
+.contact-info {
+  background: var(--clr-accent-light);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-sm);
+  width: 100%;
+  max-width: 480px;
+}
+
+.contact-info__title {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  color: var(--clr-text);
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 2px solid #c5d8f0;
+}
+
+.contact-info__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  list-style: none;
+}
+
+.contact-info__item {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+}
+
+.contact-info__icon {
+  font-size: 1.4rem;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-info__label {
+  display: block;
+  font-size: .8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  color: var(--clr-text-muted);
+  margin-bottom: 2px;
+}
+
+.contact-info__link {
+  color: var(--clr-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: .95rem;
+  transition: color var(--trans);
+}
+.contact-info__link:hover { color: var(--clr-nav-bg-dark); }
+.contact-info__link:focus-visible {
+  outline: 3px solid var(--clr-accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.contact-info__address,
+.contact-info__hours {
+  font-style: normal;
+  font-size: .95rem;
+  color: var(--clr-text);
+  line-height: 1.55;
+}
+
+/* ── Responsive ───────────────────────────────────────────── */
+
+@media (max-width: 680px) {
+  .contact-info {
+    max-width: 100%;
+  }
+
+  .page-hero {
+    padding: var(--space-xl) 0;
+  }
+}

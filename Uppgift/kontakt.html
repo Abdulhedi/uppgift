@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kontaktsida – skicka ett meddelande eller hitta kontaktuppgifter" />
+  <title>Kontakt – MinSida</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="kontakt.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header role="banner">
+    <nav class="navbar" aria-label="Primär navigering">
+      <div class="navbar__inner">
+
+        <a href="index.html" class="navbar__logo" aria-label="Startsida – gå till toppen">
+          <svg class="navbar__logo-icon" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M16 3 L29 13 L29 29 L20 29 L20 20 L12 20 L12 29 L3 29 L3 13 Z"/>
+          </svg>
+          <span class="navbar__logo-text">MinSida</span>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html"        class="navbar__link">Start sidan</a></li>
+          <li><a href="kontakt.html"  class="navbar__link">Kontakt</a></li>
+        </ul>
+
+        <!-- Hamburger – mobile only -->
+        <button class="navbar__toggle" id="menuToggle"
+                aria-controls="mobileMenu"
+                aria-expanded="false"
+                aria-label="Öppna meny">
+          <span class="navbar__toggle-bar" aria-hidden="true"></span>
+          <span class="navbar__toggle-bar" aria-hidden="true"></span>
+          <span class="navbar__toggle-bar" aria-hidden="true"></span>
+        </button>
+
+      </div>
+
+      <div class="navbar__mobile" id="mobileMenu" aria-hidden="true">
+        <ul role="list">
+          <li><a href="index.html"        class="navbar__link">Start sidan</a></li>
+          <li><a href="kontakt.html"  class="navbar__link">Kontakt</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main id="main-content">
+
+    <!-- Page header -->
+    <section class="page-hero" aria-labelledby="contact-heading">
+      <div class="container">
+        <h1 id="contact-heading" class="page-hero__title">Kontakt</h1>
+        <p class="page-hero__sub">Har du frågor eller vill höra av dig?</p>
+      </div>
+    </section>
+
+    <!-- Contact content -->
+    <section class="contact-section" aria-labelledby="form-heading">
+      <div class="container contact-section__inner">
+
+
+        <!-- ── Contact info ── -->
+        <aside class="contact-info" aria-label="Kontaktuppgifter">
+          <h2 class="contact-info__title">Kontaktuppgifter</h2>
+
+          <ul class="contact-info__list" role="list">
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">📧</span>
+              <div>
+                <strong class="contact-info__label">E-post</strong>
+                <a href="mailto:hej@minsida.se" class="contact-info__link">hej@minsida.se</a>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">📞</span>
+              <div>
+                <strong class="contact-info__label">Telefon</strong>
+                <a href="tel:+46701234567" class="contact-info__link">070-123 45 676 343</a>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">📍</span>
+              <div>
+                <strong class="contact-info__label">Adress</strong>
+                <address class="contact-info__address">
+                  Exempelgatan 1<br />
+                  123 45 Stockholm
+                </address>
+              </div>
+            </li>
+            <li class="contact-info__item">
+              <span class="contact-info__icon" aria-hidden="true">🕐</span>
+              <div>
+                <strong class="contact-info__label">Öppettider</strong>
+                <p class="contact-info__hours">
+                  Mån–Fre: 09:00–17:00<br />
+                  Lör–Sön: Stängt
+                </p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo" class="footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> MinSida. Byggd med ♥ och ren HTML.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script src="kontakt.js"></script>
+</body>
+</html>
