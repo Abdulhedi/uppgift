@@ -1,0 +1,80 @@
+
+    body { font-family: Arial, sans-serif; background: #f8fafc; margin: 0px; }
+
+    header {
+      background: #1e2d5a;
+      padding: 0 2rem;
+      height: 60px;
+      display: flex;
+      align-items: center;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: white;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+    }
+
+    nav a:hover { color: #5dcaa5; }
+
+    nav a:focus-visible {
+      outline: 2px solid #5dcaa5;
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    main {
+        width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #1e293b;
+      margin-bottom: 0.5rem;
+    }
+
+    .page-description {
+      color: #64748b;
+      margin-bottom: 2rem;
+    }
+
+    /* ── GRID LAYOUT ── */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    article {
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    article img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cat-info { padding: 1rem; }
+
+    .cat-info h2 {
+      font-size: 1.1rem;
+      color: #1e293b;
+      margin-bottom: 0.4rem;
+    }
+
+    .cat-info p {
+      font-size: 0.9rem;
+      color: #64748b;
+      line-height: 1.6;
+    }
