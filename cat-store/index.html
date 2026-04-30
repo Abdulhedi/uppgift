@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cat Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🐱 Cat Gallery</h1>
+    <p>Browse our cats</p>
+  </header>
+
+  <main>
+    <input
+      type="text"
+      id="searchInput"
+      placeholder="Search by name or breed..."
+    />
+
+    <form id="addCatForm">
+  <h2>Add a new cat</h2>
+
+  <div class="form-group">
+    <label for="catName">Name</label>
+    <input type="text" id="catName" placeholder="example: Whiskers" />
+    <p class="error" id="nameError">Name is required</p>
+  </div>
+
+  <div class="form-group">
+    <label for="catBreed">Breed</label>
+    <input type="text" id="catBreed" placeholder="example: Maine Coon" />
+    <p class="error" id="breedError">Breed is required</p>
+  </div>
+
+  <div class="form-group">
+    <label for="catAge">Age</label>
+    <input type="number" id="catAge" placeholder="example: 3" min="0" />
+    <p class="error" id="ageError">Age is required and must be 0 or more</p>
+  </div>
+
+  <div class="form-group">
+    <label for="catEmoji">Emoji</label>
+    <input type="text" id="catEmoji" placeholder="example: 🐱" />
+    <p class="error" id="emojiError">Emoji is required</p>
+  </div>
+
+  <button type="submit">Add cat</button>
+</form>
+
+    <p id="countText"></p>
+
+    <section id="catGrid"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
